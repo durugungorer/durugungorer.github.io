@@ -1,5 +1,5 @@
 ---
-title: YOUR NAME
+title: Duru Gungorer
 ---
 
 # Hi, I'm Duru Gungorer 👋
