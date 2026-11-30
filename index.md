@@ -1,5 +1,5 @@
 ---
-title: Duru Gungorer
+title: durugungorer
 ---
 
 # Hi, I'm Duru Gungorer 👋
